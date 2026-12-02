@@ -11,7 +11,7 @@ export default function Education() {
           {education.school}
         </h3>
         <p className="text-accent-deep text-[15px] font-semibold">
-          {education.program} · {education.expected}
+          {education.program}
         </p>
         <dl className="mt-4">
           <div className="border-border border-t py-3">

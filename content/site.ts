@@ -69,7 +69,6 @@ export type Site = {
     heading: string;
     school: string;
     program: string;
-    expected: string;
     currentTerm: string;
     current: string[];
     completed: string[];
@@ -114,18 +113,18 @@ export const site: Site = {
   ],
 
   hero: {
-    status: "Freshman @ UC Berkeley",
+    status: "Student @ UC Berkeley",
     tagline:
       "Business and computer science student at UC Berkeley, building at the intersection of AI, product, and people.",
     highlights: ["AI", "product", "people"],
-    // TODO(michelle): confirm pronouns and grad year.
-    meta: ["She/Her", "San Francisco & Berkeley", "Class of 2030"],
+    // TODO(michelle): confirm pronouns.
+    meta: ["She/Her", "San Francisco & Berkeley"],
   },
 
   about: {
     eyebrow: "About",
     heading: "Hi, I'm Michelle.",
-    bio: "I'm a freshman at UC Berkeley studying business and computer science. I grew up in the South Bay, and I like building tools that make everyday things easier, from AI products to apps that help students find their way around campus. Outside of class you'll find me on the tennis court, playing basketball, or out on the water windsurfing and sailing.",
+    bio: "I'm a student at UC Berkeley studying business and computer science. I grew up in the South Bay, and I like building tools that make everyday things easier, from AI products to apps that help students find their way around campus. Outside of class you'll find me on the tennis court, playing basketball, or out on the water windsurfing and sailing.",
     // TODO(michelle): swap any stat you'd rather not show.
     stats: [
       { value: "5", label: "Projects on GitHub & in progress" },
@@ -271,9 +270,8 @@ export const site: Site = {
     eyebrow: "Education",
     heading: "Berkeley & beyond",
     school: "University of California, Berkeley",
-    // TODO(michelle): confirm exact major/program name and year.
+    // TODO(michelle): confirm exact major/program name.
     program: "Business and computer science",
-    expected: "Expected 2030",
     currentTerm: "Fall 2026",
     current: ["CS 61A", "Data C8", "Math 52", "EPS 7"],
     completed: ["C++ programming course (A)"],
